@@ -3,7 +3,7 @@ name: Fudan Grades Monitor
 on:
   schedule:
     # Runs every hour
-    - cron: '11 * * * *'
+    - cron: '37 * * * *'
   workflow_dispatch: # Allows manual triggering of the workflow
 
 jobs:
